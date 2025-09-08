@@ -1,0 +1,68 @@
+# ----- IDE -----
+.idea/
+.vscode/
+*.iml
+
+# ----- OS cruft -----
+.DS_Store
+Thumbs.db
+
+# ----- CMake/CLion build dirs -----
+cmake-build-*/
+build/
+out/
+bin/
+obj/
+
+# ----- CMake generated files (in case they appear at root) -----
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# ----- Compiler/Linker outputs -----
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exp
+*.pdb
+*.idb
+*.exe
+
+# ----- Logs / temps -----
+*.log
+*.tmp
+*.temp
+*.cache
+
+# ----- CLion test temp -----
+Testing/
+
+# ----- Auto-generated compilation DB (optional to keep) -----
+compile_commands.json
+
+# ----- Vendored third-party (ignore their build artifacts but keep sources) -----
+lib/**/build*/
+lib/**/bin/
+lib/**/lib/
+lib/**/out/
+lib/**/CMakeFiles/
+lib/**/CMakeCache.txt
+lib/**/cmake_install.cmake
+lib/**/Makefile
+lib/**/Testing/
+
+# If you keep system OpenCV externally, ignore vendored OpenCV sources completely
+lib/opencv-4.12.0/
+lib/opencv-*/
+
+
