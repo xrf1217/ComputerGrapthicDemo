@@ -1,9 +1,11 @@
 #include<iostream>
-#include "Lecture1To6.h"
-
-int main()
+#include "Lecture1To2.h"
+#include "Lecture3.h"
+int main(int argc, const char** argv)
 {
-    std::cout << "Entering main...\n";
-    OnLecture00();
+    //Lecture00::OnLecture00();
+    //Lecture01::OnLecture01(argc, argv);
+    //Lecture02::OnLecture02(argc, argv);
+    Lecture3::OnLecture3(argc,argv);
     return 0;
 }

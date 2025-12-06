@@ -8,9 +8,9 @@ set(CMAKE_CXX_STANDARD 17)
 set(EIGEN_INCLUDE_DIR "${CMAKE_SOURCE_DIR}/lib/eigen-3.4.0")
 
 add_library(Libary STATIC src/library.cpp
-        src/Lecture1To6.cpp
-        src/Lecture1Import/rasterizer.cpp
-        src/Lecture1Import/Triangle.cpp)
+        src/Lecture1To2.cpp
+        src/Lecture1Import/rasterizer1.cpp
+        src/Lecture1Import/Triangle1.cpp)
 
 # 添加 Eigen 库的头文件路径
 # CMake 会自动在这个路径下查找包含的头文件
@@ -34,9 +34,18 @@ endif()
 # 添加可执行文件
 add_executable(HomeworkItem
         src/main.cpp
-        src/Lecture1To6.cpp
-        src/Lecture1Import/rasterizer.cpp
-        src/Lecture1Import/Triangle.cpp
+        src/Lecture1To2.cpp
+        src/Lecture1Import/rasterizer1.cpp
+        src/Lecture1Import/Triangle1.cpp
+        src/Lecture3.cpp
+        src/Lecture2Import/rasterizer2.cpp
+        src/Lecture2Import/Triangle2.cpp
+        src/Lecture3Import/rasterizer3.cpp
+        src/Lecture3Import/Triangle3.cpp
+        src/Lecture3Import/Shader.hpp
+        src/Lecture3Import/Texture.cpp
+        src/Lecture3Import/global.hpp
+        src/Lecture3Import/OBJ_Loader.h
 )
 target_include_directories(Libary PRIVATE ${OpenCV_INCLUDE_DIRS} ${EIGEN_INCLUDE_DIR} src)
 target_link_libraries(Libary PRIVATE ${OpenCV_LIBS})

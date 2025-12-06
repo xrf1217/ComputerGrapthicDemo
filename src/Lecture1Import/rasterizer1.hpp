@@ -1,6 +1,6 @@
 #pragma once
 
-#include "Triangle.hpp"
+#include "Triangle1.hpp"
 #include <algorithm>
 #include <vector>
 #include <map>
@@ -44,10 +44,10 @@ struct ind_buf_id
     int ind_id = 0;
 };
 
-class rasterizer
+class rasterizer1
 {
   public:
-    rasterizer(int w, int h);
+    rasterizer1(int w, int h);
     pos_buf_id load_positions(const std::vector<Eigen::Vector3f>& positions);
     ind_buf_id load_indices(const std::vector<Eigen::Vector3i>& indices);
 
@@ -65,7 +65,7 @@ class rasterizer
 
   private:
     void draw_line(Eigen::Vector3f begin, Eigen::Vector3f end);
-    void rasterize_wireframe(const Triangle& t);
+    void rasterize_wireframe(const Triangle1& t);
 
   private:
     Eigen::Matrix4f model;

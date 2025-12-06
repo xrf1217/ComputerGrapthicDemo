@@ -1,10 +1,10 @@
-#ifndef RASTERIZER_TRIANGLE_H
-#define RASTERIZER_TRIANGLE_H
+#ifndef RASTERIZER_TRIANGLE_H1
+#define RASTERIZER_TRIANGLE_H1
 
 #include <Eigen/Dense>
 #include <array>
 
-class Triangle
+class Triangle1
 {
   public:
     Eigen::Vector3f v[3]; /*the original coordinates of the triangle, v0, v1, v2 in
@@ -15,7 +15,7 @@ class Triangle
     Eigen::Vector3f normal[3];     // normal vector for each vertex
 
     // Texture *tex;
-    Triangle();
+    Triangle1();
 
     Eigen::Vector3f a() const { return v[0]; }
     Eigen::Vector3f b() const { return v[1]; }
@@ -29,4 +29,4 @@ class Triangle
     std::array<Eigen::Vector4f, 3> toVector4() const;
 };
 
-#endif // RASTERIZER_TRIANGLE_H
+#endif // RASTERIZER_TRIANGLE_H1

@@ -61,8 +61,5 @@ lib/**/cmake_install.cmake
 lib/**/Makefile
 lib/**/Testing/
 
-# If you keep system OpenCV externally, ignore vendored OpenCV sources completely
-lib/opencv-4.12.0/
-lib/opencv-*/
 
 
